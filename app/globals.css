@@ -1,7 +1,7 @@
 @import "tailwindcss";
 
 :root {
-  --background: #f6f7fb;
+  --background: #f4f2ed;
   --foreground: #0b1437;
 
   --brand: #0b1437;
@@ -19,8 +19,8 @@
   --color-brand: var(--brand);
   --color-brand-light: var(--brand-light);
   --color-accent: var(--accent);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+  --font-sans: var(--font-sans);
+  --font-serif: var(--font-serif);
 }
 
 html,
@@ -31,7 +31,7 @@ body {
 
 body {
   font-family:
-    var(--font-geist-sans),
+    var(--font-sans),
     ui-sans-serif,
     system-ui,
     -apple-system,
@@ -46,14 +46,24 @@ body {
   -moz-osx-font-smoothing: grayscale;
 }
 
+.font-serif {
+  font-family:
+    var(--font-serif),
+    ui-serif,
+    Georgia,
+    "Times New Roman",
+    serif;
+  letter-spacing: -0.015em;
+}
+
 .bg-grid {
   background-image:
     radial-gradient(
       circle at 1px 1px,
-      rgba(11, 20, 55, 0.06) 1px,
+      rgba(11, 20, 55, 0.045) 1px,
       transparent 0
     );
-  background-size: 24px 24px;
+  background-size: 18px 18px;
 }
 
 @keyframes nazar-pulse {

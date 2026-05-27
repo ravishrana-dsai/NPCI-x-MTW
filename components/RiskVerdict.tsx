@@ -79,7 +79,7 @@ export function RiskVerdict({
           <RiskGauge score={verdict.riskScore} size={210} />
         </div>
 
-        <h2 className="mt-4 text-center text-xl sm:text-2xl font-semibold tracking-tight text-zinc-900">
+        <h2 className="font-serif mt-4 text-center text-2xl sm:text-3xl text-zinc-900 leading-tight">
           {style.copy.headline}
         </h2>
         <p className="mt-1.5 text-center text-sm text-zinc-600 max-w-md mx-auto">

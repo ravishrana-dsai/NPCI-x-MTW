@@ -24,6 +24,9 @@
 .DS_Store
 *.pem
 
+# local demo captures (large webm/mp4)
+/recordings/
+
 # debug
 npm-debug.log*
 yarn-debug.log*

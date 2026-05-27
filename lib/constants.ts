@@ -1,5 +1,5 @@
 export const APP_NAME = "Nazar";
-export const APP_TAGLINE = "Saaf nazar, surakshit payment.";
+export const APP_TAGLINE = "Ek nazar, har payment se pehle.";
 export const APP_DESCRIPTION =
   "AI safety overlay for UPI payments. Catches scams the bank can't.";
 

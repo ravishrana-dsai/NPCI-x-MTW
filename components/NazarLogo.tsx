@@ -20,27 +20,29 @@ export function NazarLogo({
         xmlns="http://www.w3.org/2000/svg"
         aria-label="Nazar logo"
       >
-        <defs>
-          <radialGradient id="iris" cx="50%" cy="50%" r="50%">
-            <stop offset="0%" stopColor="#0B1437" />
-            <stop offset="55%" stopColor="#1F2A6B" />
-            <stop offset="100%" stopColor="#0B1437" />
-          </radialGradient>
-          <linearGradient id="eyeRim" x1="0" y1="0" x2="0" y2="1">
-            <stop offset="0%" stopColor="#1F2A6B" />
-            <stop offset="100%" stopColor="#0B1437" />
-          </linearGradient>
-        </defs>
+        {/* Eye almond */}
         <path
           d="M4 32 C 16 12, 48 12, 60 32 C 48 52, 16 52, 4 32 Z"
-          fill="url(#eyeRim)"
+          fill="#0B1437"
         />
-        <circle cx="32" cy="32" r="14" fill="url(#iris)" />
-        <circle cx="32" cy="32" r="5" fill="#FFB020" />
-        <circle cx="28" cy="28" r="2" fill="#ffffff" opacity="0.9" />
+        {/* Iris */}
+        <circle cx="32" cy="32" r="14" fill="#1F2A6B" />
+        {/* Amber accent ring (the brand flash) */}
+        <circle
+          cx="32"
+          cy="32"
+          r="10.5"
+          fill="none"
+          stroke="#FFB020"
+          strokeWidth="1.8"
+        />
+        {/* Pupil */}
+        <circle cx="32" cy="32" r="5.5" fill="#05091F" />
+        {/* Catchlight */}
+        <circle cx="34.5" cy="29.5" r="1.6" fill="#FFFFFF" />
       </svg>
       {withWordmark ? (
-        <span className="font-semibold tracking-tight text-zinc-900 text-lg">
+        <span className="font-serif text-zinc-900 text-xl leading-none">
           Nazar
         </span>
       ) : null}

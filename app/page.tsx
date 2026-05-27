@@ -23,7 +23,7 @@ export default function Home() {
 
   return (
     <div className="relative min-h-screen flex flex-col">
-      <div className="absolute inset-0 bg-grid pointer-events-none opacity-60" />
+      <div className="absolute inset-0 bg-grid pointer-events-none opacity-40" />
 
       <header className="relative z-20 px-4 sm:px-8 py-5 flex items-center justify-between max-w-5xl mx-auto w-full">
         <button

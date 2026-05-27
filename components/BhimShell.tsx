@@ -14,19 +14,18 @@ export function BhimShell({
 }: BhimShellProps) {
   return (
     <div className="relative mx-auto w-full max-w-[400px]">
-      <div className="absolute -inset-2 rounded-[44px] bg-zinc-900/5 blur-xl" />
+      <div
+        aria-hidden
+        className="absolute -inset-x-10 -bottom-10 top-12 rounded-[60px] bg-[radial-gradient(closest-side,rgba(11,20,55,0.22),transparent_70%)] blur-2xl"
+      />
 
-      <div className="relative rounded-[40px] bg-zinc-900 p-2 shadow-[0_30px_80px_-30px_rgba(0,0,0,0.45)]">
+      <div className="relative rounded-[40px] bg-zinc-900 p-2 shadow-[0_50px_120px_-30px_rgba(11,20,55,0.45),0_20px_40px_-15px_rgba(11,20,55,0.25)]">
         <div className="relative overflow-hidden rounded-[32px] bg-white">
           <StatusBar />
           <BhimHeader title={title} />
           <div className="relative">{children}</div>
         </div>
       </div>
-
-      <p className="mt-4 text-center text-[10px] uppercase tracking-wider text-zinc-400">
-        Concept demo · No real bank linking · Built for Mumbai Tech Week × NPCI
-      </p>
     </div>
   );
 }

@@ -241,10 +241,10 @@ function Hero() {
         <span className="h-1.5 w-1.5 rounded-full bg-[var(--accent)] animate-pulse" />
         {COPY.hero.badge}
       </div>
-      <h1 className="text-3xl sm:text-4xl lg:text-5xl font-semibold tracking-tight text-zinc-900 leading-[1.05]">
+      <h1 className="font-serif text-4xl sm:text-5xl lg:text-6xl text-zinc-900 leading-[1.02]">
         {COPY.hero.title}
       </h1>
-      <p className="mt-3 text-sm sm:text-base text-zinc-600 max-w-xl">
+      <p className="mt-4 text-sm sm:text-base text-zinc-600 max-w-xl leading-relaxed">
         {COPY.hero.subtitle}
       </p>
     </section>
