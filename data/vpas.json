@@ -1,0 +1,56 @@
+[
+  {
+    "vpa": "customercare.help@upi",
+    "displayName": "Customer Care Help",
+    "registeredDays": 4,
+    "uniqueSenders7d": 89,
+    "totalReceived7d": 320000,
+    "reportedScam": 47,
+    "namePattern": "corporate_impersonation"
+  },
+  {
+    "vpa": "kyc.update@upi",
+    "displayName": "KYC Update",
+    "registeredDays": 2,
+    "uniqueSenders7d": 156,
+    "totalReceived7d": 510000,
+    "reportedScam": 89,
+    "namePattern": "government_impersonation"
+  },
+  {
+    "vpa": "police.officer.mum@upi",
+    "displayName": "Police Officer Mumbai",
+    "registeredDays": 6,
+    "uniqueSenders7d": 41,
+    "totalReceived7d": 180000,
+    "reportedScam": 22,
+    "namePattern": "authority_impersonation"
+  },
+  {
+    "vpa": "new.merchant@upi",
+    "displayName": "New Merchant",
+    "registeredDays": 12,
+    "uniqueSenders7d": 8,
+    "totalReceived7d": 12000,
+    "reportedScam": 0,
+    "namePattern": "merchant_new"
+  },
+  {
+    "vpa": "rahul.sharma@upi",
+    "displayName": "Rahul Sharma",
+    "registeredDays": 1240,
+    "uniqueSenders7d": 23,
+    "totalReceived7d": 145000,
+    "reportedScam": 0,
+    "namePattern": "personal"
+  },
+  {
+    "vpa": "mohan.kirana@upi",
+    "displayName": "Mohan Kirana Store",
+    "registeredDays": 890,
+    "uniqueSenders7d": 412,
+    "totalReceived7d": 89000,
+    "reportedScam": 0,
+    "namePattern": "merchant_established"
+  }
+]
